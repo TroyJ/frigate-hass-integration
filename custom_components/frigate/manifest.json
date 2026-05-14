@@ -12,9 +12,9 @@
         "media_source",
         "mqtt"
     ],
-    "documentation": "https://github.com/blakeblackshear/frigate",
+    "documentation": "https://github.com/TroyJ/frigate",
     "iot_class": "local_push",
-    "issue_tracker": "https://github.com/blakeblackshear/frigate-hass-integration/issues",
+    "issue_tracker": "https://github.com/TroyJ/frigate-hass-integration/issues",
     "requirements": ["hass-web-proxy-lib==0.0.8","titlecase==2.4.1"],
-    "version": "5.15.3"
+    "version": "5.15.3-troy.1"
 }
